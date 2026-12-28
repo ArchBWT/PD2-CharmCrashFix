@@ -1,0 +1,13 @@
+{
+	"name": "Menu Charm Crash Fix",
+	"description": "Prevents C++ access violation in charmmanager.lua:957 when exiting weapon modification in the menu.",
+	"author": "ArchBWT",
+	"version": "1.0",
+	"blt_version": 2,
+	"hooks": [
+		{
+			"hook_id": "lib/managers/charmmanager",
+			"script_path": "lua/charmmanager.lua"
+		}
+	]
+}
